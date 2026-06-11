@@ -1,0 +1,25 @@
+2026-06-11 10:22:50,905 [INFO] Loaded article: sample_article.md (2189 chars)
+2026-06-11 10:22:50,905 [INFO] === STEP 1: LLM Selection ===
+2026-06-11 10:22:50,905 [INFO] Sending request to Ollama model='llama3.2'
+2026-06-11 10:23:12,157 [INFO] Received response from Ollama (len=976 chars)
+2026-06-11 10:23:12,159 [INFO] Selected hero_image: img_001 | inContext_image: img_004 | links: link_001, link_002
+2026-06-11 10:23:12,160 [INFO] Hero justification: This aerial view of a large utility-scale solar farm showcases the scale and potential of solar energy, making it an ideal hero image to grab the reader's attention.
+2026-06-11 10:23:12,160 [INFO] InContext justification: This photo of rooftop solar panels on a suburban house illustrates the integration of residential solar energy into everyday life, providing a relatable example for readers.
+2026-06-11 10:23:12,160 [INFO] Link1 justification: IRENA's global renewable energy statistics provide valuable insights into the current state and trends in renewable energy capacity, making it a relevant link to include.
+2026-06-11 10:23:12,160 [INFO] Link2 justification: NREL's research on solar photovoltaic cost reduction highlights the progress made in reducing the cost of solar energy, underscoring its increasing competitiveness with fossil fuels.
+2026-06-11 10:23:12,160 [INFO] === STEP 2: LLM Placement ===
+2026-06-11 10:23:12,160 [INFO] Sending request to Ollama model='llama3.2'
+2026-06-11 10:23:17,370 [INFO] Received response from Ollama (len=318 chars)
+2026-06-11 10:23:17,371 [INFO] Placement: in-context image after: 'Countries like Germany, China, and the United States are lea...'
+2026-06-11 10:23:17,372 [INFO] Link1 anchor phrase: 'The cost of solar panels has dropped by more than 89% since 2010'
+2026-06-11 10:23:17,372 [INFO] Link2 anchor phrase: 'Grid-scale battery storage systems are being deployed worldwide'
+2026-06-11 10:23:17,372 [INFO] === STEP 3: LLM Anchor Text Generation ===
+2026-06-11 10:23:17,372 [INFO] Sending request to Ollama model='llama3.2'
+2026-06-11 10:23:19,912 [INFO] Received response from Ollama (len=130 chars)
+2026-06-11 10:23:19,913 [INFO] Anchor text 1: 'Unlock Global Renewable Energy Trends'
+2026-06-11 10:23:19,913 [INFO] Anchor text 2: 'Discover Solar PV Cost Reduction Milestones'
+2026-06-11 10:23:19,913 [INFO] === STEP 4: Assembling Enriched Markdown ===
+2026-06-11 10:23:19,913 [INFO] Embedded link1 at phrase: 'The cost of solar panels has dropped by more than 89% since 2010'
+2026-06-11 10:23:19,913 [INFO] Embedded link2 at phrase: 'Grid-scale battery storage systems are being deployed worldwide'
+2026-06-11 10:23:19,913 [INFO] Inserted in-context image after sentence: 'Countries like Germany, China, and the United States are lea...'
+2026-06-11 10:23:19,915 [INFO] ✅ Enriched article saved to: sample_article_enriched.md
